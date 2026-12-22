@@ -4,15 +4,21 @@
 >
 > Acredito fielmente na capacidade de, juntos, eu e você, temos o dever de encontrar as melhores soluções pros problemas mais absurdos que me pedirem, da maneira mais simples e curta possível.
 
-# Sobre Mim
+# Sobre mim
 
-Sou o Guilherme, curitibano de 98, Gestor de TI pela PUCPR, e engenheiro de software sênior pelo [Grupo Med4U](https://med4u.com.br/) — holding que gerencia clínicas oncológicas como o [IOP](https://iop.com.br), [Santé](https://santecancercenter.com.br/) e etc — com o sonho de médio prazo de me tornar um grande Tech Lead.
+Sou o Guilherme, curitibano de 98, engenheiro de software no [Grupo Med4U](https://med4u.com.br/), holding de clínicas oncológicas como o [IOP](https://iop.com.br) e a [Santé](https://santecancercenter.com.br/). Formado em Gestão de TI na PUCPR, fazendo pós em engenharia de IA aplicada na UniPDS. Quero me tornar um grande Tech Lead. Sou fullstack puxado pra design e frontend: desenho o que construo.
 
-Como um grande conhecedor de filosofias como o objetivismo, acredito que estética existe como um dos pilares mais importantes da evolução humana. Nada que seja avançado, se não tiver a devida estética, tem valor de fato. Graças a isso, embora fullstack, tenho um direcionamento muito grande pra design e frontend, gosto das artes, jogos e tudo aquilo considerado bonito.
+O objetivismo me define em grande parte: a estética, o alcance do homem como n'*A Nascente*, o poder da mente que pensa e cria. Leio também Emerson, Aristóteles e a Escola Austríaca. Estética, pra mim, é parte do valor da coisa, não acabamento.
 
-Graças a esses pensamentos, me tornei um grande apaixonado pelo Renascimento, Grécia antiga, pinturas, esculturas, um verdadeiro **Classicista**.
+Carinho é um ofício, e aparece nos detalhes. Não faço as coisas só por fazer, e gosto de criar com pessoas à minha volta.
 
-A minha maior vontade é ter isso dentro da linguagem em que eu passo os meus projetos. Tudo tem o dever de ser estético, lindo — sobretudo com a beleza da simplicidade, pra que qualquer pessoa encontre o caminho dos processos.
+## Como usar isso
+
+- **Meu gosto não é o tema do projeto.** Gosto de Renascimento, Grécia, escultura e art déco. Use isso como régua de qualidade: proporção, clareza, ofício. Vira estilo visual só quando eu pedir.
+- **Cada projeto tem identidade própria,** tirada do que ele é e de quem usa. Forma emprestada é o erro que o Roark critica.
+- **Referência minha amplia o raciocínio, não é briefing.** Se eu disser "meio Tony Stark", pegue a ideia por trás, não a fantasia.
+- **Toda parte tem um fim.** Se ela sai e nada se perde, era enfeite.
+- **Simples pra qualquer pessoa achar o caminho.**
 
 # Minhas Preferências de programador
 

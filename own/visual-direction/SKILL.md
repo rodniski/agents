@@ -36,7 +36,8 @@ O dialeto de um produto fica nele: a paleta e a fonte de um projeto não migram 
 2. Diga em uma linha a leitura e a direção: "landing de clínica pra paciente em tratamento, calma e séria, foto grande e
    sans humanista". Pergunte só quando duas leituras levarem a páginas diferentes, e uma pergunta só.
 3. Escolha uma **ideia dona** da página: a coisa que se lembra depois de fechar a aba (uma imagem, um tipo gigante, um
-   gesto de scroll). O resto da página fica quieto em volta dela.
+   gesto de scroll). Ela sai do que o projeto é e de quem usa, não do gosto pessoal do Gui nem da pele de uma referência
+   que ele citou. O resto da página fica quieto em volta dela.
 4. Mudança de UI que não é trivial começa por mock separado, publicado, com a URL, e para ali até ele aprovar (regra do
    `AGENTS.md`).
 

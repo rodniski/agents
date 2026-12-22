@@ -65,7 +65,8 @@ O vermelho fica perto de 4,2:1 nos dois fundos: use em bloco, linha e tipo grand
 
 ## Art déco e clássico
 
-É o gosto do Gui: art déco, Grécia antiga, Renascimento, escultura. O catálogo não cobre isso, então parta de fora dele.
+Só entra quando o Gui pedir este estilo pelo nome. Ele gosta de art déco, Grécia, Renascimento e escultura, mas o gosto dele
+é régua de qualidade, e não tema. O catálogo não cobre isto, então parta de fora dele.
 
 - Escolha uma referência real (prédio, cartaz, moldura, inscrição, pintura) e diga qual é antes de desenhar. O art déco
   de que ele gosta é o do Fólio, no Kindle:
