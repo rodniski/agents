@@ -12,13 +12,13 @@ Toda medida vem de redes que não viram aquele texto no treino (cinco dobras, qu
 ```bash
 npm install
 node dados.mjs                            # lê ~/.agents/skills e gera embeddings (baixa o multilingual-e5-base)
-ROTEADOR_CPU=1 cargo run --release        # ~2 min num processador de 16 threads
+cargo run --release                       # GPU; use ROTEADOR_CPU=1 pra rodar no processador
 cargo test --release
 ```
 
 O resultado sai no terminal e em `dados/resultado.json`. A primeira compilação leva uns 12 minutos.
 
-Sem `ROTEADOR_CPU`, ele usa a GPU por Vulkan. Em 2026-12-22 isso quebrava no Windows com o toolchain `windows-gnu` (`cubecl-ir`: `Expected type ... to implement dyn SizedType`); o `windows-msvc` ainda não foi testado.
+Sem `ROTEADOR_CPU`, ele treina na GPU por Vulkan. No Windows com o toolchain `windows-gnu`, o `build.rs` impede o ligador de descartar os registros da GPU; sem isso o Burn quebra com `Expected type ... to implement dyn SizedType`.
 
 ## Dados
 
