@@ -57,7 +57,7 @@ Ten skills, in Portuguese, distilled from the 40 I used before. Each folder has 
 | [interface](own/interface/SKILL.md) | UX reasoning, microinteractions, component behaviour, mobile web, toasts |
 | [code](own/code/SKILL.md) | debugging, test-first, module design |
 | [planning](own/planning/SKILL.md) | stress-testing a plan, mapping a project, handoff |
-| [brief](own/brief/SKILL.md) | turning a loose idea into a clear request |
+| [brief](own/brief/SKILL.md) | understanding a large or loose request before acting on it |
 | [secure-by-design](own/secure-by-design/SKILL.md) | threat model and controls before shipping |
 | [writing](own/writing/SKILL.md) | prose without the AI tells |
 | [agent-docs](own/agent-docs/SKILL.md) | skills, `AGENTS.md`, `CLAUDE.md` |
@@ -69,7 +69,12 @@ To add one, create `own/<skill>/SKILL.md`, add a line to the list in `AGENTS.md`
 
 ## The gate
 
-`hooks/skill-gate.mjs` blocks Claude Code from writing a UI file (`.tsx`, `.jsx`, `.astro`, `.css`, `.scss`, `.html`) until `motion` and `interface` are loaded. Each subagent has to load its own. Writing "sem skill" in a prompt lifts it for that prompt. Files written through the shell are not checked.
+I almost never call a skill by name, so `hooks/skill-gate.mjs` makes Claude Code reach for them on its own:
+
+- Every prompt of 25 characters or more gets a short reminder to load the skill that matches.
+- Some files can't be written until their skills are loaded: UI files need `motion` and `interface`, `.swift` needs `swift`, `AGENTS.md`, `CLAUDE.md` and `SKILL.md` need `agent-docs`, `README.md` and `CHANGELOG.md` need `writing`.
+
+Each subagent has to load its own. Writing "sem skill" in a prompt lifts both for that prompt. Files written through the shell are not checked.
 
 ```bash
 node --test hooks/                   # tests

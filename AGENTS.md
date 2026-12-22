@@ -191,14 +191,14 @@ Cor, tipografia e metáfora = dialeto do produto, e o dono é o repo: leia os to
 
 # Skills (auto)
 
-Ficam em `~/.agents/skills/<nome>/SKILL.md`. **Não espere eu digitar `/skill`:** se o pedido casar, carregue antes de agir. No Claude Code e no Cursor a descrição de cada uma já está no contexto; no Codex, use esta lista e leia o arquivo.
+Ficam em `~/.agents/skills/<nome>/SKILL.md`. **Eu quase nunca chamo skill, então a iniciativa é sua:** se o pedido casar, carregue antes de agir, sem perguntar nem anunciar. Várias podem valer juntas. No Claude Code e no Cursor a descrição de cada uma já está no contexto; no Codex, use esta lista e leia o arquivo.
 
 - `motion`: animar, código GSAP, gesto, SVG, transição de página, revisar movimento
 - `visual-direction`: landing, redesign, direção, paleta, fontes, variações pra comparar
 - `interface`: UX, microinteração, comportamento e acabamento de componente, web no celular, toast, escolha de lib
 - `code`: bug, lentidão, teste primeiro, desenho de módulo
 - `planning`: grelhar plano, mapear projeto nebuloso, handoff
-- `brief`: montar ou melhorar um pedido ou prompt
+- `brief`: pedido grande, solto ou com mais de uma leitura, antes de executar
 - `secure-by-design`: auth, API, upload, admin, PII, dado clínico
 - `writing`: texto pra gente ler
 - `agent-docs`: skill, `AGENTS.md`, `CLAUDE.md`

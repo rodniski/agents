@@ -1,9 +1,10 @@
 ---
 name: brief
 description: >-
-  Transforma uma ideia solta num pedido bem montado pra um agente executar: objetivo, contexto, limites e critério de
-  pronto. Use quando o Gui disser "/brief", "monta o prompt", "melhora meu prompt", "organiza esse pedido" ou quiser um
-  prompt pra outra IA. Achar furo num plano é da planning; instrução permanente (skill, AGENTS.md) é da agent-docs.
+  Entende e organiza um pedido grande ou solto antes de executar: objetivo, contexto, limites e critério de pronto. Use por
+  conta própria quando o pedido abrir projeto, tela ou feature nova, vier com várias ideias misturadas ou tiver mais de uma
+  leitura possível, e quando o Gui quiser um prompt pra outra IA. Achar furo num plano é da planning; skill e AGENTS.md são
+  da agent-docs.
 ---
 
 # Brief
@@ -14,7 +15,8 @@ O brief diz ao agente o que ele não tem como adivinhar. O que o modelo já faz 
 
 | O pedido | O que fazer |
 |---|---|
-| Ideia pra executar nesta conversa | Monte o brief, mostre e espere o ok. Com o ok, execute |
+| Pedido grande ou solto pra executar aqui | Monte o brief pra você. Mostre só o que entendeu, em duas ou três linhas com as suposições, e siga executando |
+| A dúvida muda o resultado e errar sai caro (apaga, publica, refaz muita coisa) | Pergunte antes, com a sua recomendação |
 | Prompt pra outra IA ou outra sessão | Monte o brief completo, sem depender desta conversa, e entregue num bloco de código |
 | "Melhora esse prompt" | Reescreva e diga em até três linhas o que mudou e por quê |
 | Pedido que já está claro | Diga que está claro e execute. Brief de tarefa pequena só atrasa |
@@ -49,4 +51,4 @@ O brief diz ao agente o que ele não tem como adivinhar. O que o modelo já faz 
 
 - Um agente que não viu a conversa saberia por onde começar e quando parar.
 - Nada no brief contradiz o que ele disse, e toda suposição está marcada.
-- Ele confirmou, ou o pedido era só o texto do prompt.
+- Ele leu o que você entendeu antes de o trabalho aparecer pronto, ou o pedido era só o texto do prompt.

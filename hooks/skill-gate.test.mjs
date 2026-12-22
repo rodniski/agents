@@ -56,3 +56,21 @@ test("subagente precisa carregar as próprias skills", () => {
   s.skill("interface");
   assert.ok(barrou(s.grava("/app/Tela.tsx", "agente-1")));
 });
+
+test("cada tipo de arquivo pede a skill dele", () => {
+  const s = sessao();
+  for (const [f, skill] of [["/ios/Tela.swift", "swift"], ["C:\\app\\AGENTS.md", "agent-docs"], ["/app/README.md", "writing"]]) {
+    assert.match(s.grava(f), new RegExp(`Skill: \`${skill}\`\\.`));
+    s.skill(skill);
+    assert.ok(!barrou(s.grava(f)), f);
+  }
+  assert.ok(!barrou(s.grava("/app/notas.md")));
+});
+
+test("pedido de verdade ganha lembrete; resposta curta e aviso automático, não", () => {
+  const s = sessao();
+  assert.match(s.pede("essa tela tá travando quando abro o menu"), /carregue-a antes de agir/);
+  assert.equal(s.pede("boa, manda ver"), "");
+  assert.equal(s.pede("<task-notification>a tarefa em segundo plano terminou</task-notification>"), "");
+  assert.equal(s.pede("arruma o menu dessa tela, mas sem skill"), "");
+});
