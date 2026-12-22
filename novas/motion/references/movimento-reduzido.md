@@ -19,7 +19,7 @@ Sobrescreva por componente. O reset global em `*` mata também o nível "manter"
 - **Motion:** o padrão é ignorar a preferência. Ponha `<MotionConfig reducedMotion="user">` na raiz; ele corta `x`, `y`,
   `scale`, `rotate` e layout e mantém opacidade. Ele não vê `transform` escrito como string nem `clipPath`: nesses, ramifique
   com `useReducedMotion()`.
-- **GSAP:** `gsap.matchMedia()`, que desfaz sozinho quando a preferência muda. Detalhe na skill `gsap`.
+- **GSAP:** `gsap.matchMedia()`, que desfaz sozinho quando a preferência muda. Todo ramo precisa deixar o conteúdo visível.
 - **Lenis:** não instancie. Se a preferência ligar com a página aberta, chame `destroy()` e cancele o
   `requestAnimationFrame`.
 - **Canvas, WebGL, Anime.js:** o CSS não alcança. Leia `matchMedia` e escute `change`, porque trocar a opção no sistema não

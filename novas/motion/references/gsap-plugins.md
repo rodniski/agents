@@ -1,4 +1,4 @@
-# Plugins
+# Plugins do GSAP
 
 ## Conteúdo
 - SplitText
@@ -93,4 +93,4 @@ useGSAP(
 ## CustomEase
 
 `CustomEase.create("nome", ".17,.67,.83,.67")` aceita os quatro números do `cubic-bezier` do CSS. Use para levar ao GSAP
-as curvas da skill `motion` ou do design system. Crie uma vez, no topo do módulo.
+as curvas do `SKILL.md` ou do design system. Crie uma vez, no topo do módulo.

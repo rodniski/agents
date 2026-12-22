@@ -1,4 +1,4 @@
-# ScrollTrigger
+# GSAP ScrollTrigger
 
 ## Conteúdo
 - Ordem de criação

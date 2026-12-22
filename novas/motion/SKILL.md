@@ -1,10 +1,10 @@
 ---
 name: motion
 description: >-
-  Cria, revisa e audita movimento de interface: decide se anima, com qual curva, duração ou mola, e cobre gesto,
-  SVG, transição de página e movimento reduzido. Use para animar algo, dar vida, corrigir animação travada ou
-  estranha, achar onde falta movimento ou dar nome a um efeito (easing, spring, drag, View Transitions).
-  Código GSAP é da skill gsap; acabamento sem movimento é da interface.
+  Cria, revisa, conserta e audita movimento de interface: se anima, curva, duração, mola, gesto, SVG, transição de página,
+  reduced motion e código GSAP (timeline, ScrollTrigger, pin, scrub, SplitText, Flip). Use para animar, sequenciar, prender
+  ao scroll, corrigir animação que trava, pisca ou pula, achar onde falta movimento ou dar nome a um efeito. Acabamento sem
+  movimento é da interface.
 ---
 
 # Motion
@@ -20,13 +20,16 @@ interrupção e movimento reduzido decididos.
 | Arrastar, soltar, flick, sheet, swipe, mola | Roteiro + `references/gestos-e-molas.md` |
 | Animar SVG: traço, morph, caminho, ícone, logo | Roteiro + `references/svg.md` |
 | Transição entre páginas ou rotas; exit que não dispara | Roteiro + `references/transicao-de-pagina.md` |
+| Escrever ou consertar código GSAP; sequência em timeline; animação que duplica, pisca ou some no segundo clique | `references/gsap.md` |
+| Prender ao scroll: pin, scrub, snap, parallax, scroll horizontal; pin que pula | `references/gsap.md` + `references/gsap-scrolltrigger.md` |
+| Texto por letra ou linha, layout que muda, morph, arrastar com GSAP | `references/gsap.md` + `references/gsap-plugins.md` |
 | Tratar `prefers-reduced-motion`, enjoo, WCAG; marquee ou carrossel automático | `references/movimento-reduzido.md` |
 | Revisar uma animação ou um diff | `references/revisar-e-auditar.md`, parte "Revisar" |
 | Auditar o movimento do projeto | `references/revisar-e-auditar.md`, parte "Auditar" |
 | Achar onde falta movimento | `references/revisar-e-auditar.md`, parte "Achar oportunidades" |
 | "Como chama aquele efeito…" | `references/vocabulario.md`. Responda com o nome e, se houver dúvida, um ou dois vizinhos e a diferença |
 
-Se a peça usa GSAP, decida aqui e escreva o código com a skill `gsap`. Em iOS e Android valem o roteiro e os parâmetros
+Conserto de código que já existe dispensa o roteiro: vá direto à referência. Em iOS e Android valem o roteiro e os parâmetros
 de mola; a API é a nativa (skill `swift` no iOS, `MotionScheme` no Android).
 
 ## Roteiro de decisão
@@ -133,4 +136,5 @@ O tom acompanha o produto: painel denso é seco e rápido; peça lúdica aceita 
 - [ ] Repetir o gatilho no meio não reinicia nem salta.
 - [ ] Rodou com `prefers-reduced-motion` ligado: sem deslocamento grande, e o estado continua legível.
 - [ ] Foi visto a 10% da velocidade no painel Animations: origem certa, propriedades em sincronia, sem imagem dupla.
+- [ ] Se usa GSAP, passou também no "Pronto quando" de `references/gsap.md`.
 - [ ] O que só dá para julgar sentindo (bounce, gesto em aparelho real) está listado para o Gui testar.

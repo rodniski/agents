@@ -23,7 +23,7 @@ contraste (calculados: `#787774` sobre `#F7F6F3` dá 4,14:1; `#E61919` sobre `#F
 ## O que ficou de fora
 
 - **Proibição total de travessão**: regra de texto, e o assunto é da `writing`.
-- **Esqueletos GSAP e regras de curva**: são da `gsap` e da `motion`.
+- **Esqueletos GSAP e regras de curva**: são da `motion`.
 - **Mapa de design systems (Fluent, Carbon, Polaris, GOV.UK) e apêndices de links**: ele não usa nenhum.
 - **Next.js, RSC, `next/font`**: fora da stack.
 - **Vocabulário de ~50 efeitos**: o modelo já conhece os nomes.

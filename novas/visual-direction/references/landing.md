@@ -1,7 +1,6 @@
 # Landing, portfólio e site público
 
-Stack do `AGENTS.md`: Astro, Tailwind 4, GSAP e Three.js. Código GSAP segue a skill `gsap`; decisão de movimento, a
-`motion`.
+Stack do `AGENTS.md`: Astro, Tailwind 4, GSAP e Three.js. Movimento e código GSAP seguem a skill `motion`.
 
 ## Três botões
 

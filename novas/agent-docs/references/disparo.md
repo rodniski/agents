@@ -7,7 +7,7 @@ O agente escolhe pela `description`, antes de ver o corpo. Regra de uso escrita 
 1. O que ela faz, em terceira pessoa. "Eu ajudo" e "você pode usar" atrapalham a escolha.
 2. "Use quando...", com as palavras que o Gui digita (informal, em português) e o termo em inglês que ele também usaria.
    Uma menção por situação: três sinônimos do mesmo pedido gastam espaço de outra situação.
-3. O limite com a vizinha, se houver: "código GSAP é com gsap".
+3. O limite com a vizinha, se houver: "animação é com motion".
 
 Ponha o termo mais forte no começo. Corte autor, método e elogio.
 

@@ -40,8 +40,8 @@ vai a `translateY(-6px) rotate(-45deg)`, em 250ms.
 ## Morph
 
 Animar `d` direto exige o mesmo número e tipo de comandos nos dois caminhos, e o suporte a `d` no CSS precisa ser conferido
-nos navegadores do projeto. Se os caminhos diferem, use MorphSVG, que vem no pacote `gsap` público desde a 3.13; a
-configuração está na skill `gsap`.
+nos navegadores do projeto. Se os caminhos diferem, use MorphSVG, que vem no pacote `gsap` público desde a 3.13. Pra
+escrever, volte ao `SKILL.md` e siga a linha de morph com GSAP.
 
 ## Gradiente e filtro
 

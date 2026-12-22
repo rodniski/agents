@@ -1,25 +1,17 @@
----
-name: gsap
-description: "Escreve e conserta código GSAP em React/TanStack Start e Astro: useGSAP, timeline, ScrollTrigger (pin, scrub, snap), SplitText, Flip, MorphSVG, Draggable. Use quando o pedido envolver GSAP, animação presa ao scroll, seção pinada, parallax, pin que pula, animação que duplica ou pisca ao carregar. Para decidir se anima, com que curva e duração, use motion."
----
-
 # GSAP
 
-Vale para `gsap` 3.13 ou mais novo e `@gsap/react` 2. Curva, duração e se a animação deve existir são decisões da skill
-`motion`; aqui fica o código.
+Vale para `gsap` 3.13 ou mais novo e `@gsap/react` 2. Curva, duração e se a animação deve existir saem do roteiro do
+`SKILL.md`; aqui fica o código.
 
-## Situação
-
-| O pedido | O que fazer |
-|---|---|
-| Animação em componente React | `useGSAP` com `scope`, na seção React |
-| Página ou script Astro | seção Astro |
-| Pin, scrub, snap, scroll horizontal, `batch`, Lenis | leia `references/scrolltrigger.md` antes de escrever |
-| Texto por letra ou linha, layout que muda, morph, traço, arrastar | escolha na tabela de plugins e leia `references/plugins.md` |
-| Pin pula, trigger dispara no lugar errado | "Diagnóstico" em `references/scrolltrigger.md` |
-| Conteúdo pisca ao carregar | seção "Entrada sem piscar" |
-| Animação duplicada, presa no meio ou que some no segundo clique | seções React e "Conflito entre tweens" |
-| Hover, fade ou troca de cor sem sequência | CSS resolve; não traga GSAP só para isso |
+## Conteúdo
+- Registro e licença
+- React e TanStack Start (StrictMode, limpeza, SSR, troca de rota)
+- Astro
+- Entrada sem piscar
+- Conflito entre tweens
+- Qual plugin
+- Desempenho
+- Pronto quando
 
 ## Registro e licença
 
