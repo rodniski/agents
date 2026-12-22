@@ -1,0 +1,1 @@
+{"name":"roteador-dados","private":true,"type":"module","scripts":{"dados":"node dados.mjs"},"dependencies":{"@huggingface/transformers":"^4.3.2"}}

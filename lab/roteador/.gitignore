@@ -1,0 +1,4 @@
+# Privado: pedidos reais do histórico, embeddings e resultados com texto
+dados/
+target/
+node_modules/

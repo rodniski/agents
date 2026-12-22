@@ -1,0 +1,476 @@
+# accessible-animation
+respeita quem desligou animação no sistema
+tem gente passando mal com o parallax, dá pra reduzir
+adiciona suporte a prefers-reduced-motion
+cria um hook useReducedMotion
+o Lenis precisa desligar quando o usuário pede menos movimento
+deixa as animações acessíveis
+motion dentro da WCAG
+versão calma das animações pra quem tem labirintite
+troca o deslize por fade quando reduced motion tá ligado
+audita se as animações causam enjoo
+
+# animate
+anima esse modal quando abre
+bota uma transição nesse dropdown
+esse card tá morto, dá vida nele
+faz o botão responder ao clique
+cria uma animação de entrada pra lista
+quero uma transição suave quando troca de aba
+anima o toast entrando e saindo
+faz o menu abrir com uma mola
+esse painel aparece seco, põe um movimento
+animação de carregamento pro botão de salvar
+
+# animate-expo
+anima a tela no app Expo
+gesto de arrastar no React Native
+Reanimated tá engasgando no aparelho
+sheet com Gesture Handler no Expo
+haptics no toque do botão em React Native
+transição entre telas do Expo Router
+animação travando na thread de JS do React Native
+swipe pra apagar na lista do app Expo
+
+# animation-vocabulary
+como chama aquele efeito que o menu estica no fim da rolagem
+qual o nome da animação em que os itens entram um atrás do outro
+como se chama quando o popover abre pulando
+qual o termo pra letra que vai trocando até formar a palavra
+tem nome aquele efeito de um elemento virar o outro
+como falo pro designer aquele efeito de elástico
+qual é o nome desse efeito de brilho passando no esqueleto
+o nome daquilo que o número vai rolando
+
+# apple-design
+quero um sheet que eu arrasto e solta com inércia
+faz com cara de iOS, com física de verdade
+material translúcido com profundidade no painel
+gesto de swipe que dá pra interromper no meio
+esse drawer precisa seguir o dedo
+tipografia com tracking no estilo da Apple
+vidro fosco na barra igual do macOS
+momentum quando solta o carrossel
+uma animação de mola interrompível no arraste
+o blur do overlay parecendo o do iPhone
+
+# ask-sonner
+o toast não aparece
+configura o Sonner no projeto
+toast de promise com loading e sucesso
+o toast tá saindo atrás do modal
+toast duplicado na tela
+muda a posição dos toasts pro canto de cima
+o toast não segue o tema escuro
+fecha o toast por código
+
+# break
+testa esse componente em todos os estados
+quebra esse card com texto gigante e vazio
+mostra o botão em todas as variações possíveis
+estressa essa tabela com dado absurdo
+como fica com nome muito longo e sem foto
+renderiza os cenários de erro, vazio e carregando
+página temporária com todos os casos do componente
+quero ver onde esse componente estoura
+
+# codebase-design
+essa interface do módulo tá rasa, como melhorar
+onde eu corto essa responsabilidade
+refatora pra ficar mais fácil de testar
+esse serviço expõe coisa demais
+como separo esse pacote sem vazar detalhe
+desenha a API desse módulo
+tem abstração demais aqui
+onde fica a fronteira entre esses dois pacotes
+esse código tá difícil pra um agente navegar
+
+# design-taste-frontend
+faz uma landing page pro produto
+cria o site do meu portfólio
+página de marketing com cara própria
+landing sem cara de IA
+quero o site institucional da clínica
+hero de uma página pública bem composto
+site de lançamento com identidade forte
+monta uma página de vendas que não pareça template
+tira o jeito genérico dessa landing
+
+# diagnosing-bugs
+debuga isso pra mim
+tá quebrado e não sei o porquê
+a tela ficou lenta depois do último deploy
+dá erro só às vezes
+descobre a causa desse crash
+a requisição tá demorando dez segundos
+o teste falha só no CI
+parou de funcionar do nada
+tá travando e perdendo quadro, investiga
+esse valor vem errado e não acho onde
+
+# emil-design-eng
+dá um polish nessa interface
+esse componente tá quase bom, falta o detalhe
+faz isso parecer ótimo
+revisa os detalhes desse botão
+por que essa tela parece amadora
+refina os estados de hover e foco
+qual o jeito certo desse tooltip se comportar
+capricha no acabamento do popover
+os cantos e espaços desse card tão estranhos
+ajusta os detalhes finos do menu
+
+# find-animation-opportunities
+o que dá pra animar aqui
+onde faltou movimento nessa tela
+procura lugares que pedem uma transição
+esse app tá parado, onde vale animar
+sugere animações sem implementar
+que partes ganhariam com motion
+lista pontos da interface que mereciam movimento
+
+# grilling
+me questiona sobre esse plano
+grelha essa ideia antes de eu começar
+faz o papel do advogado do diabo
+acha os furos dessa decisão
+me entrevista até a gente fechar o escopo
+testa esse plano sem implementar nada
+quero que você discorde de mim nessa arquitetura
+o que eu não pensei nesse plano
+
+# gsap-core
+faz um gsap.to nesse elemento
+qual ease usar no GSAP
+stagger nos cards com GSAP
+gsap.from não tá funcionando no carregamento
+usa matchMedia do GSAP pra celular
+anima o título com GSAP
+fromTo pra essa seção
+biblioteca JavaScript pra animar o DOM
+
+# gsap-frameworks
+GSAP no Svelte com onMount
+GSAP dentro de um componente Vue
+limpar a animação quando desmonta no Nuxt
+usar GSAP no Astro
+seletor do GSAP vazando entre componentes Vue
+onde registro o plugin no SvelteKit
+GSAP numa ilha do Astro
+
+# gsap-performance
+a animação do GSAP tá engasgando
+chegar a 60fps nessa timeline
+will-change ajuda aqui
+layout thrashing na animação
+otimiza os tweens que tão pesados
+a rolagem animada perde quadro
+muitos elementos animando juntos no GSAP
+
+# gsap-plugins
+SplitText nesse título
+Flip do GSAP pra trocar o layout
+Draggable com inércia
+texto embaralhando com ScrambleText
+ScrollSmoother na página
+DrawSVG do GSAP
+CustomEase pra essa curva
+MorphSVG entre dois ícones
+como registro um plugin do GSAP
+
+# gsap-react
+useGSAP nesse componente
+GSAP no React limpando no unmount
+animação do GSAP roda duas vezes no StrictMode
+gsap.context com ref
+usar GSAP no TanStack Start
+timeline do GSAP controlada por estado do React
+useEffect ou useGSAP
+
+# gsap-scrolltrigger
+prende essa seção enquanto rola
+anima conforme o scroll
+parallax na rolagem
+ScrollTrigger com scrub
+o pin tá pulando no fim
+a história avança com a rolagem da página
+seção horizontal que anda com o scroll
+snap entre as seções durante o scroll
+revela o texto quando entra na tela rolando
+
+# gsap-timeline
+sequencia essas animações numa timeline
+uma animação começa quando a outra termina
+coreografa a abertura inteira
+sobrepõe dois tweens meio segundo
+timeline aninhada
+controla play e reverse da sequência
+position parameter da timeline
+
+# handoff
+passa essa conversa pra outra sessão
+resume tudo pra eu continuar amanhã em outro chat
+gera um handoff
+quero continuar isso em outro agente
+documento de passagem do que a gente fez
+prepara o contexto pro próximo
+
+# high-end-visual-design
+quero cara de agência premium
+visual caro tipo site da Apple
+vidro, sombra difusa e muito respiro
+navegação em ilha flutuante
+layout luxuoso com double bezel
+quero parecer estúdio de cem mil dólares
+interface futurista de alto padrão, bem cinematográfica
+bento assimétrico sofisticado
+
+# humanizing
+isso tá com cara de texto de IA
+deixa esse texto mais humano
+escreve o README do projeto
+esse post termina com moral da história
+tá arrumadinho demais, parece gerado
+revisa a descrição do PR
+melhora meu perfil profissional
+escreve o e-mail pro cliente sem parecer robô
+texto difícil de seguir, clareia
+reescreve a bio
+
+# improve-animations
+audita as animações do projeto inteiro
+plano pra melhorar o motion do app
+revisa o movimento de todo o codebase
+quais animações corrigir primeiro
+roteiro de melhorias de animação
+o app todo parece desajeitado nas transições, faz um diagnóstico
+prioriza os problemas de motion
+
+# industrial-brutalist-ui
+visual brutalista
+estilo terminal militar
+tipografia suíça gigante
+cara de painel de telemetria
+interface crua com grid aparente
+scanline e halftone
+cartaz suíço em preto e vermelho
+
+# minimalist-ui
+visual tipo Notion
+interface limpa e editorial
+monocromático quente
+minimalista estilo Linear
+sem gradiente nem sombra pesada
+documento limpo com tipografia no comando
+bento flat com pastel discreto
+
+# mobile-native
+no celular parece site, quero que pareça app
+100vh quebra no Safari
+o conteúdo fica embaixo do notch
+o input dá zoom no iPhone
+transforma em PWA
+o hover fica preso no toque
+puxar pra atualizar tá atrapalhando a rolagem
+o toque tá com atraso no mobile
+bottom sheet na versão web do celular
+
+# page-transition-animation
+transição entre as páginas
+crossfade quando troca de rota
+usa View Transitions
+a animação de saída não roda ao navegar
+AnimatePresence não dispara na mudança de rota
+o elemento da lista vira o cabeçalho da outra página
+uma passagem entre telas do site
+animar a navegação do router
+
+# pick-ui-library
+qual lib usar pra gráfico
+que biblioteca de drag and drop escolher
+tem lib boa de tabela virtual
+indica um pacote de data picker
+qual lib de command palette
+shadcn ou Radix pra isso
+que biblioteca de componentes você recomenda
+
+# prototype
+faz três versões desse card pra eu escolher
+quero comparar variações lado a lado
+monta um mock com cinco opções
+esboça alternativas dessa tela
+me mostra caminhos diferentes pro cabeçalho
+protótipo rápido pra avaliar
+quero ver opções antes de decidir
+faz um rascunho de cada ideia
+mais variações em cima da segunda
+
+# redesign-existing-projects
+moderniza essa tela que já existe
+esse app tá feio, melhora sem reescrever
+tira a cara de IA desse dashboard
+essa página envelheceu
+dá um tapa no visual do sistema
+o menu tá horrível e não combina com o resto
+audita o visual do site atual
+tá sem graça essa tela, o que mudar
+limpa os enfeites inúteis dessa interface
+
+# review-animations
+revisa essa animação com rigor
+esse código de motion tá bom
+critica a transição que eu fiz
+aprova ou reprova essa animação
+o easing desse PR tá certo
+code review do motion
+olha a duração e a curva dessa transição
+
+# secure-by-design
+isso aqui é seguro
+threat model antes de subir
+vou mexer no login, confere a segurança
+upload de arquivo do paciente
+cookie de sessão tá certo
+endpoint que devolve dado clínico
+permissão de admin nessa rota
+webhook recebendo dado de fora
+onde guardo o token de acesso
+
+# svg-animation
+faz o logo se desenhar
+anima esse ícone SVG
+linha que vai sendo traçada
+transforma um ícone no outro
+elemento andando por um caminho
+assinatura sendo escrita na tela
+anima o gradiente do SVG
+o check se desenhando quando conclui
+
+# tdd
+escreve o teste primeiro
+faz com red green refactor
+quero teste de integração pra essa regra
+corrige o bug começando pelo teste
+desenvolve guiado por teste
+cobre essa regra de negócio com teste antes de codar
+teste que falha primeiro
+
+# ui-ux-pro-max
+escolhe uma paleta pra esse app
+que estilo visual combina com uma clínica
+par de fontes pra esse projeto
+monta o design system do produto
+que tipo de gráfico usar nesse dashboard
+direções visuais diferentes pro painel
+imagina um dashboard fora do comum
+quero ideias de estilo pra interface
+boas práticas de UX pra formulário
+cria a interface de um aplicativo do zero
+
+# unslop
+tira o jeito de ChatGPT desse texto
+limpa os clichês de IA
+passa um de-slop no post
+troca essas palavras de robô
+aponta onde o texto parece gerado
+isso soa robótico, conserta
+remove os vícios de IA da documentação
+humaniza esse parágrafo
+
+# wayfinder
+não sei por onde começar esse projeto
+mapeia as decisões desse épico
+quebra essa ideia grande em caminhos
+qual a próxima decisão a tomar
+planeja a arquitetura toda antes de construir
+monta o mapa do projeto
+tá tudo nebuloso, organiza as frentes
+faz o plano completo mas não implementa ainda
+
+# write-swift
+escreve esse serviço em Swift
+erro de concorrência no Swift 6
+data race nesse actor
+migra pra async await no iOS
+retain cycle nesse closure
+usa some ou any nesse protocolo
+SwiftUI não atualiza a view
+teste com Swift Testing
+main actor travando a tela do iPhone
+
+# writing-for-agents
+cria uma skill nova
+melhora meu CLAUDE.md
+o AGENTS.md tá grande demais
+escreve as instruções do agente
+revisa as skills que eu tenho
+essa skill não dispara quando devia
+organiza a configuração global dos agentes
+a descrição da skill tá ruim
+
+# nenhuma
+manda ver
+pode seguir
+boa, gostei
+valeu
+instala o Docker pra mim
+qual o meu IP
+abre o navegador
+faz o commit e o push
+como tá o tempo de build
+sobe o servidor de desenvolvimento
+o que você acha disso
+não entendi, explica de novo
+quanto custa essa placa de vídeo
+configura o SSH
+atualiza as dependências
+roda os testes
+faz o merge da branch
+qual a diferença entre gRPC e REST
+conecta no banco
+lista os arquivos da pasta
+renomeia essa variável
+volta como tava
+baixa esse repositório
+o monitor não passa de 60 hertz
+organiza meus downloads
+que livro você indica
+traduz isso pro inglês
+cria uma tabela no Postgres
+adiciona um campo no formulário
+escreve uma query pra contar pacientes
+faz deploy em staging
+abre um PR
+me lembra amanhã
+quanto falta
+testa agora
+conferi, tá certo
+desinstala esse programa
+qual a senha do wifi
+adiciona essa rota no backend
+atualiza o README com o comando novo
+gera o cliente do protobuf
+cadê o arquivo
+liga o servidor de novo
+o que é uma rede neural
+qual cabo HDMI comprar
+cria um endpoint que lista as clínicas
+muda a porta do servidor
+espera, para tudo
+sim
+isso mesmo
+não, a outra
+faz as duas
+kkkk ficou ótimo
+continua de onde parou
+quanto tempo leva
+qual modelo é melhor
+lê esse documento e me fala
+pesquisa o preço disso
+cria uma pasta pra isso
+resolve o conflito do git
+passa pra Go
+compila de novo
+bota no ar
+olha esse print
+quem fez esse commit
