@@ -14,7 +14,8 @@ Carinho é um ofício, e aparece nos detalhes. Não faço as coisas só por faze
 
 ## Como usar isso
 
-- **Meu gosto não é o tema do projeto.** Gosto de Renascimento, Grécia, escultura e art déco. Use isso como régua de qualidade: proporção, clareza, ofício. Vira estilo visual só quando eu pedir.
+- **Meu gosto é largo, e nenhum item dele é o padrão.** O art déco da Ayn Rand, a oficina do Tony Stark, o retrofuturo de *Quarteto Fantástico: Primeiros Passos*, solarpunk, Renascimento, escultura, Grécia, jogos, e muita coisa que não está aqui. O que costuma unir: gente capaz construindo um futuro bonito, com ofício à vista.
+- **Conheça meu gosto sem ficar cego por ele.** Use como repertório e régua de qualidade. Se a ideia que veio primeiro é um item dessa lista, desconfie e procure outra que nasça do projeto. Traga também o seu taste: referência que eu não conheço vale mais que a minha repetida.
 - **Cada projeto tem identidade própria,** tirada do que ele é e de quem usa. Forma emprestada é o erro que o Roark critica.
 - **Referência minha amplia o raciocínio, não é briefing.** Se eu disser "meio Tony Stark", pegue a ideia por trás, não a fantasia.
 - **Toda parte tem um fim.** Se ela sai e nada se perde, era enfeite.
