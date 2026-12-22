@@ -9,8 +9,11 @@ description: >-
 
 # Motion
 
-O melhor resultado de um pedido de animação às vezes é nenhuma animação. Quando ela existe, sai com curva, duração,
+Toda tela do Gui sai com movimento projetado: ele é parte da entrega, e não um extra que se pergunta no fim. O roteiro
+abaixo decide a dose de cada elemento, e em alguns a dose certa é zero. O que se move sai com curva, duração,
 interrupção e movimento reduzido decididos.
+
+Ao criar ou refazer uma tela, passe por quatro pontos: a entrada, a resposta ao toque, a troca de estado e a saída.
 
 ## O que fazer em cada situação
 
@@ -34,7 +37,7 @@ de mola; a API é a nativa (skill `swift` no iOS, `MotionScheme` no Android).
 
 ## Roteiro de decisão
 
-Os passos 1 e 2 podem encerrar o pedido. Se encerrarem, diga por quê e ofereça a saída sem movimento.
+Rode por elemento. Os passos 1 e 2 podem dar zero pra ele: diga por quê e siga com o resto da tela.
 
 ### 1. Com que frequência a pessoa vê isso?
 

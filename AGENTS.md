@@ -140,8 +140,8 @@ Microsserviços em Go seguindo Clean Architecture, em monorepo com Turborepo e B
 Vale em **todo** harness (Cursor, Claude, Codex) e em **toda** prosa pra mim: chat, explicação, docs, PR, copy. Não é só front.
 
 - **Chat (sempre):** sem puffery/vocabulário IA; sem bajulação nem frase de chatbot; voz ativa; palavra simples; fato concreto > feeling; sem emoji ornamental; bold raro; sentence case.
-- **Estrutura (sempre, skill `humanizing`):** não fechar com a moral; nomear em vez de aludir (arquivo, linha, número, nome); dizer direto em vez de enfeitar; conclusão primeiro, caminho depois; dizer o que ficou aberto ou não verificado; parte do tamanho do peso, sem simetria de enfeite; escrever pra quem lê. Sem trocar um tell por outro (seco forçado, casual fingido, dúvida inventada).
-- **Texto longo** (docs, changelog, PR body, post, README): leia o `SKILL.md` da `humanizing` antes de escrever e passe pela `unslop` depois — `cleanup` pra só apontar, `rewrite` pra reescrever.
+- **Estrutura (sempre, skill `writing`):** não fechar com a moral; nomear em vez de aludir (arquivo, linha, número, nome); dizer direto em vez de enfeitar; conclusão primeiro, caminho depois; dizer o que ficou aberto ou não verificado; parte do tamanho do peso, sem simetria de enfeite; escrever pra quem lê. Sem trocar um tell por outro (seco forçado, casual fingido, dúvida inventada).
+- **Texto longo** (docs, changelog, PR body, post, README): carregue a `writing` antes de escrever e confira o vocabulário dela antes de entregar.
 - Código, diff e contrato técnico denso não se “unslopam” como prosa — mas a fala em volta deles, sim.
 
 # Perguntas são Apenas Leitura (Read-Only)
@@ -171,6 +171,10 @@ Vale em **todo** harness (Cursor, Claude, Codex) e em **toda** prosa pra mim: ch
 
 # Trabalho Visual e Design
 
+**Tela sempre passa pelas skills, sem eu pedir.** Antes de criar ou mudar uma tela, carregue `motion` e `interface`; se for página, layout ou estilo, também `visual-direction`. **As duas primeiras são obrigatórias:** toda tela nasce com movimento projetado, na dose que o roteiro da `motion` der pra cada elemento, e com UX e microinteração pensadas, no nível do Linear. No Claude Code, um hook barra a gravação sem elas; carregue as skills em vez de gravar pelo shell. Só eu dispenso, escrevendo "sem skill".
+
+Em tela nova ou pedido grande, abra com o que entendeu em duas linhas (objetivo, direção, o que fica de fora) antes de construir.
+
 Cor, tipografia e metáfora = dialeto do produto, e o dono é o repo: leia os tokens e a skill de design dele antes de escrever cor. Não descreva paleta de produto aqui — envelhece calada. Não leve o dialeto de um produto pra outro.
 
 - Não altere componentes reais primeiro. Pra mudança de UI, layout ou texto que não seja trivial: crie mocks estáticos separados, publique-os e relate a URL. Pare e aguarde aprovação antes de implementar.
@@ -187,49 +191,17 @@ Cor, tipografia e metáfora = dialeto do produto, e o dono é o repo: leia os to
 
 # Skills (auto)
 
-Skills em `~/.agents/skills/` (Claude e Cursor já redirecionam pra cá). Essa pasta é só índice de symlinks: as minhas vivem em `own/`, as terceiras em `vendor/[<fonte>/]`. **Não espere o usuário digitar `/skill`.** Se o pedido casar com o gatilho, leia o `SKILL.md` correspondente **antes** de agir e siga o corpo.
+Ficam em `~/.agents/skills/<nome>/SKILL.md`. **Não espere eu digitar `/skill`:** se o pedido casar, carregue antes de agir. No Claude Code e no Cursor a descrição de cada uma já está no contexto; no Codex, use esta lista e leia o arquivo.
 
-| Skill | Gatilho (quando carregar) |
-|-------|---------------------------|
-| `unslop` | revisar/reescrever texto longo antes de publicar, tirar slop, “parece ChatGPT” (`cleanup` / `rewrite` / `teach` / `mimic`) |
-| `humanizing` | camada de estrutura depois do `unslop`: moral no fim, ordem cronológica, fechamento arrumado, alusão vaga (`review` / `rewrite` / `draft`). Repo: `~/Documents/GitHub/humanizing` |
-| `design-taste-frontend` | landing, portfólio, site de marketing, redesign de página pública: dials, AI tells, pre-flight anti-slop |
-| `redesign-existing-projects` | melhorar/modernizar/auditar site ou app existente sem reescrever, tirar cara de IA |
-| `minimalist-ui` | só quando a direção já for editorial/minimalista tipo Notion ou Linear |
-| `high-end-visual-design` | só quando a direção pedida for premium/agência tipo Apple: vidro, double-bezel, spring motion |
-| `industrial-brutalist-ui` | só quando a direção pedida for brutalista/industrial: Swiss print, terminal tático |
-| `ui-ux-pro-max` | cardápio pra divergir: catálogo de estilos, paletas e fontes + regras de UX/a11y |
-| `wayfinder` | mapa de projeto, épico na neblina, chartar decisões, frontier (`/wayfinder`) |
-| `grilling` | grelhar ideia/plano, stress-test, fechar entendimento antes de agir |
-| `diagnosing-bugs` | bug difícil, “debug isso”, algo quebrado/lento: loop que reproduz antes de hipótese |
-| `tdd` | feature ou fix test-first, red-green, testes de integração |
-| `codebase-design` | desenhar/refatorar interface de módulo, onde fica o seam, deixar testável |
-| `writing-for-agents` | criar/editar skill, `AGENTS.md` ou `CLAUDE.md` |
-| `secure-by-design` | feature sensível, auth, cookie, API, upload, admin, PII/clínico, threat model pré-ship |
-| `handoff` | passar a conversa pra outra sessão (só por invocação) |
-| `emil-design-eng` | polish de UI, detalhe de componente, decisão de animação, “fazer parecer ótimo” |
-| `animate` | criar animação/transição do zero, dar vida a componente |
-| `review-animations` | revisar código de motion com régua alta (só por invocação) |
-| `improve-animations` | auditar o motion de um codebase inteiro e gerar plano priorizado (read-only) |
-| `find-animation-opportunities` | “o que dá pra animar aqui?” — propõe motion com valores, sem implementar |
-| `animation-vocabulary` | “como chama aquele efeito…” — nome exato de um efeito de motion |
-| `apple-design` | UI com gesto, spring, sheet/drag, material translúcido, tipografia estilo Apple na web |
-| `mobile-native` | app **web** que precisa parecer instalado no celular: PWA, 100vh, notch, tap, sheet |
-| `write-swift` | escrever/revisar/migrar Swift, concorrência Swift 6, data race, retain cycle |
-| `prototype` | várias versões reais de uma peça de UI com picker pra comparar (só por invocação) |
-| `pick-ui-library` | escolher lib pra uma tarefa de front (só por invocação) |
-| `ask-sonner` | usar/debugar Sonner (toasts em React) |
-| `animate-expo` | só se um dia houver React Native/Expo — mobile aqui é nativo |
-| `gsap-core` / `gsap-timeline` / `gsap-scrolltrigger` / `gsap-plugins` / `gsap-performance` / `gsap-react` / `gsap-frameworks` | qualquer código GSAP; `gsap-react` em React, `gsap-frameworks` em Astro |
-| `break` | renderizar um componente em todos os estados e estressar antes de entregar |
-| `svg-animation` | stroke draw-on, morph, motion path, ícone/logo animado |
-| `page-transition-animation` | transição de rota/página, View Transitions API |
-| `accessible-animation` | reduced-motion em GSAP/Lenis/CSS, motion acessível |
+- `motion`: animar, código GSAP, gesto, SVG, transição de página, revisar movimento
+- `visual-direction`: landing, redesign, direção, paleta, fontes, variações pra comparar
+- `interface`: UX, microinteração, comportamento e acabamento de componente, web no celular, toast, escolha de lib
+- `code`: bug, lentidão, teste primeiro, desenho de módulo
+- `planning`: grelhar plano, mapear projeto nebuloso, handoff
+- `brief`: montar ou melhorar um pedido ou prompt
+- `secure-by-design`: auth, API, upload, admin, PII, dado clínico
+- `writing`: texto pra gente ler
+- `agent-docs`: skill, `AGENTS.md`, `CLAUDE.md`
+- `swift`: Swift e SwiftUI
 
-Regras de uso que as skills não dizem sozinhas (origem e atualização ficam no `README.md`):
-
-- **Taste** (`design-taste-frontend`, `redesign-existing-projects`, `minimalist-ui`, `high-end-visual-design`, `industrial-brutalist-ui`): camada de auditoria anti-slop. Onde prescrevem stack (Next, lib de UI) ou paleta, as **Stacks** deste arquivo e o DS do projeto vencem.
-- **`ui-ux-pro-max`** é cardápio, não decisor: tira 3 estilos distantes do catálogo, justifica cada um contra o brief e monta os três com `prototype` pra eu escolher. Nunca aceita o primeiro resultado da busca (é o clichê do nicho). `references/quick-reference.md` e `references/pro-rules.md` valem como checklist de pré-entrega em app de produto.
-- **Emil** (`emil-design-eng`, `animate`, `*-animations`, `apple-design`…): os exemplos usam Motion e React; com GSAP/Anime.js ou fora de React, aplica o princípio (curva, duração, interrupção, quando não animar) e traduz a API. `apple-design` é física e gesto; `high-end-visual-design` é direção visual.
-- **GSAP** é o motion de landing e de cena; Emil segue valendo pro princípio. `break` é automática aqui (no upstream era só por invocação).
-- **Engenharia** (`grilling`, `wayfinder`, `tdd`…): citam `CONTEXT.md` e ADRs; use se o repo tiver, ignore se não.
+Se duas regras discordarem, o repo vence este arquivo, e este arquivo vence a skill.

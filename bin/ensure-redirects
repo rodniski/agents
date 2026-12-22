@@ -10,6 +10,20 @@ CURSOR_RULE="${CURSOR_RULES}/gui-agents.mdc"
 mkdir -p "$SKILLS" "$CURSOR_RULES" "${HOME}/.claude" "${HOME}/.codex" "${HOME}/.cursor"
 test -f "$AGENTS" || { echo "missing $AGENTS"; exit 1; }
 
+# liga <alvo> <link>: não toca no que já está certo. No Windows sem privilégio de symlink, pasta vira junção.
+export MSYS=winsymlinks:nativestrict # no Git Bash, ln -s copiaria em vez de ligar
+liga() {
+  [[ "$(readlink "$2" 2>/dev/null)" == "$1" ]] && return 0
+  if [[ -e "$2" && ! -L "$2" ]]; then echo "aviso: $2 existe e não é link; não mexi"; return 0; fi
+  if ln -sfn "$1" "$2.novo" 2>/dev/null; then rm -f "$2"; mv -T "$2.novo" "$2"; return 0; fi
+  if [[ -d "$1" ]] && command -v cygpath >/dev/null; then
+    rm -f "$2"
+    node -e 'require("fs").symlinkSync(process.argv[1], process.argv[2], "junction")' "$(cygpath -w "$1")" "$(cygpath -w "$2")"
+    return 0
+  fi
+  echo "aviso: não consegui ligar $2 -> $1 (no Windows, ative o Modo de Desenvolvedor)"
+}
+
 # Skills minhas que vivem em repo próprio: clona em own/ se faltar.
 # Localmente own/<nome> pode ser symlink pro checkout de desenvolvimento.
 for repo in rodniski/humanizing; do
@@ -17,28 +31,27 @@ for repo in rodniski/humanizing; do
   [[ -e "$dest" ]] || git clone -q "https://github.com/${repo}.git" "$dest"
 done
 
-# skills/ é só índice plano pros harnesses (eles não descem em subpasta).
-# Fonte real: own/<nome> (minhas) e vendor/[<fonte>/]<nome> (terceiras).
-# Recria os symlinks relativos, poda os quebrados e avisa de pasta real
-# largada em skills/ (ex.: `npx skills add --copy`), que deve ir pra vendor/.
+# skills/ é só o índice que os harnesses leem (eles não descem em subpasta). Entra o que está em own/.
+# vendor/ guarda as skills de origem, fora do índice: servem de fonte, de crédito e de volta atrás.
+# humanizing tem repo próprio e foi absorvida pela writing, então também fica fora.
 for link in "$SKILLS"/*; do
-  if [[ -L "$link" && ! -e "$link" ]]; then rm "$link"; fi
+  if [[ -L "$link" ]]; then rm "$link"; fi
 done
-for dir in "$CANON"/own/*/ "$CANON"/vendor/*/ "$CANON"/vendor/*/*/; do
-  test -f "${dir}SKILL.md" || continue
-  rel="${dir#"$CANON"/}"
-  ln -sfn "../${rel%/}" "${SKILLS}/$(basename "$dir")"
+for dir in "$CANON"/own/*/; do
+  name="$(basename "$dir")"
+  [[ -f "${dir}SKILL.md" && "$name" != humanizing ]] || continue
+  liga "${CANON}/own/${name}" "${SKILLS}/${name}"
 done
 for dir in "$SKILLS"/*/; do
   name="$(basename "$dir")"
   [[ -L "${dir%/}" || "$name" == synced ]] && continue
-  echo "aviso: skills/${name} é pasta real; mova pra own/ ou vendor/<fonte>/"
+  echo "aviso: skills/${name} é pasta real; mova pra own/"
 done
 
-ln -sfn "$SKILLS" "${HOME}/.claude/skills"
-ln -sfn "$SKILLS" "${HOME}/.cursor/skills"
-ln -sfn "$AGENTS" "${HOME}/.claude/CLAUDE.md"
-ln -sfn "$AGENTS" "${HOME}/.codex/AGENTS.md"
+liga "$SKILLS" "${HOME}/.claude/skills"
+liga "$SKILLS" "${HOME}/.cursor/skills"
+liga "$AGENTS" "${HOME}/.claude/CLAUDE.md"
+liga "$AGENTS" "${HOME}/.codex/AGENTS.md"
 
 # Cursor não tem CURSOR.md nem AGENTS.md global. Link via rule alwaysApply + @arquivo.
 cat > "$CURSOR_RULE" <<EOF
@@ -53,6 +66,9 @@ Siga integralmente as preferências pessoais em:
 
 Em conflito de domínio/produto, o \`AGENTS.md\` do repositório (e Project Rules) vencem este arquivo.
 EOF
+
+# Trava de skill em arquivo de tela (só Claude Code)
+if command -v node >/dev/null; then node "${CANON}/hooks/install.mjs"; else echo "aviso: sem node, os hooks não foram ligados"; fi
 
 echo "Redirects OK:"
 printf '  %s -> %s\n' \

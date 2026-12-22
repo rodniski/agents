@@ -43,3 +43,14 @@ Escrito por mim, sem fonte antiga: quando um toast serve; filtro e aba na URL; l
 - **OTP e paleta de comandos**: o Base UI já tem os dois, então `input-otp` e `cmdk` viraram segunda opção.
 - **Toast**: a skill antiga só conhecia Sonner, mas o labs usa o `Toast` do Base UI
   (`m4core/frontend/labs/web/src/components/ui/toast.tsx`).
+
+## Raciocínio de UX e microinterações
+
+Entraram a pedido do Gui ("loucuras de UX da equipe do Linear"). Fontes lidas em 22/12/2026:
+
+- [Invisible details, do Linear](https://linear.app/now/invisible-details): triângulo do submenu e menu que ensina atalho.
+- [Invisible Details of Interaction Design, Rauno Freiberg](https://rauno.me/craft/interaction-design): menu de contexto sem animação de entrada, item que pisca, ação leve durante o gesto e destrutiva ao soltar. O arrasto do slider veio de um resumo, sem conferir no texto integral.
+- [Web Interface Guidelines, Vercel](https://github.com/vercel-labs/web-interface-guidelines) (MIT): interface otimista, desfazer, atalho de envio, aceitar texto livre, estado na URL.
+- [Linear's visual key feedback](https://unsung.aresluna.org/linears-visual-key-feedback), por resumo de busca: tecla pressionada acende no tooltip.
+- Espiar com Espaço: visto em site de atalhos de terceiros.
+- Sem fonte externa, escolha minha: foco no próximo item ao apagar, barra de seleção que não empurra a lista, dígito que se move, confirmação no botão de copiar, espera antes do indicador, e a exceção de registro clínico, pagamento e envio.

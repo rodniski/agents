@@ -1,10 +1,10 @@
 ---
 name: interface
 description: >-
-  Dá acabamento e define o comportamento de componente web: estados, foco, formulário, popover, dialog, toast (Base UI,
-  Sonner), vidro e profundidade, PWA e web no celular, escolha de lib e teste em todos os estados. Use quando o Gui disser
-  "dá um polish", "estranho no celular", "quebra esse componente", "qual lib uso". Estilo e layout de página são da
-  `visual-direction`; animação, da `motion`.
+  Pensa a UX e o comportamento de tela e componente web: microinteração, velocidade percebida, teclado, desfazer, estados,
+  foco, formulário, popover, dialog, toast, vidro, web no celular, escolha de lib e teste de estados. Use em qualquer tela
+  e quando o Gui disser "dá um polish", "UX nível Linear", "estranho no celular", "qual lib uso". Estilo da página é da
+  visual-direction; animação, da motion.
 ---
 
 # Interface
@@ -13,7 +13,8 @@ description: >-
 
 | Pedido | Faça |
 | --- | --- |
-| Criar ou dar acabamento em componente | Siga este arquivo |
+| Criar ou mudar tela ou componente | Siga este arquivo, começando por "O raciocínio de UX" |
+| Dar acabamento no que já funciona | "Microinterações" e "Detalhes que somam" |
 | Vidro, sombra, camadas, tipografia fina | Leia [references/material.md](references/material.md) |
 | Web no celular, PWA, sheet, carrossel, "no Chrome funciona e no telefone não" | Leia [references/mobile-web.md](references/mobile-web.md) |
 | Toast: criar, estilizar, não aparece, aparece duas vezes | Leia [references/toast.md](references/toast.md) |
@@ -23,6 +24,47 @@ description: >-
 
 Tokens, componentes e skill de design do repo vencem os valores daqui. Procure o componente em `components/ui` antes de
 criar outro.
+
+## O raciocínio de UX
+
+A régua é o Linear: a ferramenta some e sobra o trabalho. Passe por estas perguntas antes de escrever a tela, e deixe a
+resposta aparecer no que você constrói:
+
+1. **Qual ação a pessoa mais repete aqui?** Ela fica à mão, tem atalho e responde sem espera nem animação no caminho.
+2. **O que ela vê no instante do toque?** A tela muda na hora e o servidor confirma depois. Se falhar, volta atrás, diz o
+   que houve e oferece tentar de novo. A exceção é o que não pode parecer feito antes de estar: registro clínico,
+   pagamento, envio. Esses esperam a confirmação e mostram que estão esperando.
+3. **E se ela errar?** Desfazer ganha de confirmar.
+4. **Como o novato vira veterano?** O caminho do mouse ensina o do teclado: menu e tooltip mostram o atalho da ação.
+5. **Onde ela estava?** Seleção, rolagem, filtro e rascunho sobrevivem a voltar, recarregar e trocar de aba.
+6. **O que ela faz em seguida?** Toda tela, inclusive a vazia e a de erro, oferece o próximo passo.
+7. **Qual detalhe ela vai sentir sem notar?** Pelo menos um por tela, escolhido da lista abaixo ou inventado pra ela. Diga
+   no relato qual foi.
+
+Em app de produto, a surpresa vem de rapidez e precisão. O efeito que chama atenção pra si fica pra landing.
+
+## Microinterações
+
+Cada uma resolve um atrito real. Use onde o atrito existe:
+
+| Onde | Detalhe |
+|---|---|
+| Submenu | Área segura em triângulo entre o cursor e o submenu, pra diagonal não fechar o que a pessoa mirava |
+| Menu de contexto | Abre sem animação, no ponto do clique, e fecha com fade curto. O item escolhido pisca uma vez antes de sumir |
+| Tooltip | O primeiro espera; os vizinhos abrem na hora. Mostra o atalho, e a tecla já pressionada acende |
+| Command palette (`⌘K`) | Abre e troca de resultado sem animação. Ação comum vem antes da busca, com o atalho ao lado |
+| Lista | Setas movem, Espaço espia sem sair do lugar, Enter abre, Shift estende a seleção |
+| Seleção múltipla | Barra de ações aparece com a contagem e não empurra a lista |
+| Item apagado ou movido | Os vizinhos fecham o vão, e o foco vai pro próximo item em vez de se perder |
+| Ação leve num gesto | Dispara durante o gesto. A destrutiva só dispara ao soltar |
+| Slider e campo arrastável | O arrasto continua quando o ponteiro sai do controle |
+| Copiar | O próprio botão confirma por um instante, sem toast |
+| Campo com formato | Aceita o que a pessoa cola, com espaço e pontuação, e arruma depois |
+| Texto longo editável | Enter envia em campo de uma linha; `⌘/Ctrl+Enter` envia em `textarea` |
+| Carregamento curto | O indicador só aparece se a espera for perceptível, e então fica tempo bastante pra não piscar |
+| Número que muda | `tabular-nums`, e só o dígito que mudou se move |
+
+O movimento de cada uma sai da `motion`. No toque, todo hover precisa de outro caminho.
 
 ## Base UI
 
@@ -90,6 +132,8 @@ Todo componente interativo nasce com a lista inteira, porque o modelo tende a en
 
 - Cada estado que o componente pode ter foi visto na tela, não deduzido do código.
 - Tab, Enter, Espaço, Esc e setas funcionam, e o foco volta pro gatilho ao fechar.
+- As sete perguntas de "O raciocínio de UX" têm resposta visível na tela, e o relato diz qual foi o detalhe da sétima.
+- A ação principal funciona só com o teclado, e o atalho está à vista.
 - Texto longo, zero item e contêiner de 320px não quebram.
 - Os dois temas foram conferidos, se o projeto tiver os dois.
 - O relato separa o que foi verificado do que só um telefone de verdade confirma.
